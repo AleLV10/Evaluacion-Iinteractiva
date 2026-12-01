@@ -1,0 +1,786 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Alejandra López Vega | Portafolio</title>
+
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,800;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Hoja de estilos personalizada -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-bs-spy="scroll" data-bs-target="#navbarNivel1" data-bs-offset="95" tabindex="0">
+
+  <!-- Figuras suaves de color en el fondo -->
+  <div class="bg-shapes-layer" aria-hidden="true">
+    <div class="bg-shape shape-blob-lilac"></div>
+    <div class="bg-shape shape-circle-sky"></div>
+    <div class="bg-shape shape-pill-sage"></div>
+    <div class="bg-shape shape-blob-rose"></div>
+  </div>
+
+  <!-- =========================================================
+       NIVEL 1: PORTAFOLIO PERSONAL Y PROFESIONAL
+       ========================================================= -->
+  <nav id="navbarNivel1" class="navbar navbar-expand-xl fixed-top custom-navbar">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#inicio">
+        <span class="brand-dot"></span> Alejandra López
+      </a>
+
+      <button class="navbar-toggler border-2 border-dark" type="button" data-bs-toggle="collapse" data-bs-target="#menuNivel1" aria-controls="menuNivel1" aria-expanded="false" aria-label="Abrir menú">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="menuNivel1">
+        <ul class="navbar-nav ms-auto align-items-xl-center gap-1">
+          <li class="nav-item"><a class="nav-link" href="#inicio">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="#sobre-mi">Sobre mí</a></li>
+          <li class="nav-item"><a class="nav-link" href="#experiencia">Experiencia</a></li>
+          <li class="nav-item"><a class="nav-link" href="#habilidades">Habilidades</a></li>
+          <li class="nav-item"><a class="nav-link" href="#arte">Arte y creatividad</a></li>
+
+          <!-- Acceso a Nivel 2 con submenú de atajos -->
+          <li class="nav-item dropdown ms-xl-1">
+            <a class="btn btn-artistic btn-sm dropdown-toggle px-3" href="#portafolio-academico" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              <i class="bi bi-journal-bookmark-fill me-1"></i> Portafolio académico
+            </a>
+            <ul class="dropdown-menu dropdown-menu-end custom-dropdown">
+              <li><h6 class="dropdown-header text-navy fw-bold">Evaluación interactiva</h6></li>
+              <li><a class="dropdown-item" href="#portafolio-academico">Ir al portafolio del curso</a></li>
+              <li><hr class="dropdown-divider"></li>
+              <li><a class="dropdown-item" href="#acad-tipos">Tipos de portafolios digitales</a></li>
+              <li><a class="dropdown-item" href="#acad-plantillas">Plantillas</a></li>
+              <li><a class="dropdown-item" href="#acad-organizacion">Organización del contenido</a></li>
+              <li><a class="dropdown-item" href="#acad-visual">Personalización del contenido y apariencia</a></li>
+              <li><a class="dropdown-item" href="#acad-conclusion">Conclusión y evaluación final</a></li>
+            </ul>
+          </li>
+
+          <li class="nav-item ms-xl-1">
+            <a class="nav-link" href="#contacto">Contacto</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- INICIO -->
+  <header id="inicio" class="hero-section hero-editorial">
+    <div class="container">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-7">
+          <p class="hero-eyebrow mb-2">
+            Santiago Tangamandapio, Michoacán · Lógica y Creatividad
+          </p>
+          <h1 class="display-4 editorial-title mb-2">
+            Alejandra <span class="highlight-underline">López Vega</span>
+          </h1>
+          <p class="h5 fw-semibold text-coral mb-3">
+            Diseño soluciones con lógica y la creatividad
+          </p>
+          <p class="text-muted-custom mb-4">
+            Ingeniera en Sistemas Computacionales (TecNM Campus Jiquilpan), desarrolladora de software, docente y creadora visual en dibujo artístico y pintura.
+          </p>
+
+          <div class="d-flex flex-wrap gap-3">
+            <a href="#portafolio-academico" class="btn btn-artistic btn-lg">
+              Portafolio académico <i class="bi bi-arrow-down-right ms-1"></i>
+            </a>
+            <a href="#sobre-mi" class="btn btn-outline-artistic btn-lg">
+              Sobre mí
+            </a>
+          </div>
+        </div>
+
+        <div class="col-lg-5 text-center">
+          <div class="hero-frame-clean mx-auto">
+            <img src="IMG_20260131_185848.jpg"
+                 alt="Alejandra López Vega" class="img-fluid hero-photo-clean">
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- SOBRE MÍ Y EDUCACIÓN -->
+  <section id="sobre-mi" class="section-padding bg-white-soft border-top border-bottom border-2 border-dark">
+    <div class="container">
+      <div class="row g-4 align-items-start">
+        <div class="col-lg-7">
+          <span class="section-kicker"><i class="bi bi-person-heart"></i> Perfil</span>
+          <h2 class="editorial-title h1 mb-3">Sobre mí</h2>
+          <p class="text-muted-custom mb-2">
+            Soy Ingeniera en Sistemas apasionada por la tecnología, el arte y la creación de soluciones que combinan lógica y creatividad. Me gusta transformar ideas en proyectos funcionales y visualmente atractivos, desarrollando software, diseñando interfaces o creando obras pictóricas.
+          </p>
+          <p class="text-muted-custom mb-4">
+            Mi objetivo es seguir aprendiendo y aplicar mis conocimientos en proyectos que aporten valor, innovación y un toque artístico, con enfoque en análisis de datos, liderazgo y mejora continua.
+          </p>
+
+          <div class="row g-3 mb-4">
+            <div class="col-sm-4">
+              <div class="p-3 rounded-4 border bg-white h-100" style="border-color: var(--border-delicate) !important;">
+                <div class="fw-bold small text-navy mb-1"><i class="bi bi-cpu text-navy me-1"></i> Software y datos</div>
+                <p class="small text-muted-custom mb-0">Aplicaciones web, móviles, escritorio, bases de datos y análisis.</p>
+              </div>
+            </div>
+            <div class="col-sm-4">
+              <div class="p-3 rounded-4 border bg-white h-100" style="border-color: var(--border-delicate) !important;">
+                <div class="fw-bold small text-navy mb-1"><i class="bi bi-easel2 text-magenta me-1"></i> TIC y docencia</div>
+                <p class="small text-muted-custom mb-0">Herramientas digitales aplicadas a entornos académicos y técnicos.</p>
+              </div>
+            </div>
+            <div class="col-sm-4">
+              <div class="p-3 rounded-4 border bg-white h-100" style="border-color: var(--border-delicate) !important;">
+                <div class="fw-bold small text-navy mb-1"><i class="bi bi-palette text-magenta me-1"></i> Artes y diseño</div>
+                <p class="small text-muted-custom mb-0">Dibujo artístico, pintura e interfaces visuales.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="p-3 rounded-4 border bg-white" style="border-color: var(--border-delicate) !important;">
+            <div class="fw-bold small text-navy mb-2"><i class="bi bi-mortarboard text-navy me-1"></i> Educación</div>
+            <div class="small text-muted-custom mb-1">
+              <strong>2019 – 2024:</strong> Ingeniería en Sistemas Computacionales · TecNM Campus Jiquilpan (Especialidad en desarrollo web y apps).
+            </div>
+            <div class="small text-muted-custom mb-0">
+              <strong>2016 – 2019:</strong> Preparatoria con Diploma en Contabilidad · COBAEM Plantel Chavinda.
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-5">
+          <div class="quote-card mb-3">
+            <p class="fw-semibold text-navy mb-0">
+              Conceptualización de sistemas complejos y transformación en aplicaciones reales y prácticas con liderazgo y mejora continua.
+            </p>
+          </div>
+          <div class="p-3 rounded-4 border bg-white small" style="border-color: var(--border-delicate) !important;">
+            <div class="fw-bold text-navy mb-2"><i class="bi bi-trophy text-magenta me-1"></i> Reconocimientos</div>
+            <ul class="custom-list mb-0 text-muted-custom">
+              <li><strong>2024:</strong> 1er lugar en ANFECA Regional (UNAM – León) con <em>COLIBRIVIEW</em> y participación en XVIII Expo Nacional Emprendedora (UABJO).</li>
+              <li><strong>2023:</strong> Finalista en EXPOCIENCIAS Michoacán y participante en EXPOCIENCIAS Nacional – Sonora con <em>COLIBRIVIEW</em>.</li>
+              <li><strong>2022:</strong> Participación en 1er y 2do desafío de ENECB.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCIA PROFESIONAL Y PROYECTOS -->
+  <section id="experiencia" class="section-padding">
+    <div class="container">
+      <div class="mb-4">
+        <span class="section-kicker"><i class="bi bi-briefcase"></i> Trayectoria y portafolio</span>
+        <h2 class="editorial-title h1 mb-0">Experiencia profesional y proyectos</h2>
+      </div>
+
+      <div class="row g-4 mb-4">
+        <div class="col-lg-6">
+          <div class="timeline-card h-100">
+            <span class="small fw-bold text-coral d-block mb-1">Jul 2023 – Ene 2026</span>
+            <h3 class="h5 fw-bold mb-2"><i class="bi bi-building text-navy me-2"></i>Comercializadora de Plásticos de Alta Calidad SA de CV</h3>
+            <p class="small fw-semibold text-navy mb-2">Encargada de Recursos Humanos y Desarrollo de Software</p>
+            <ul class="custom-list small text-muted-custom mb-0">
+              <li>Gestión de personal y administración de procesos internos.</li>
+              <li>Desarrollo de aplicación en Python para monitoreo de producción.</li>
+              <li>Control y visualización de datos para mejora continua.</li>
+              <li>Soporte técnico en sistemas y equipos de oficina.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="col-lg-6">
+          <div class="timeline-card h-100">
+            <span class="small fw-bold text-coral d-block mb-1">Ene 2024 – Jun 2024</span>
+            <h3 class="h5 fw-bold mb-2"><i class="bi bi-phone text-magenta me-2"></i>TecNM Campus Jiquilpan — Proyecto COLIBRIVIEW</h3>
+            <p class="small fw-semibold text-navy mb-2">Residente de Ingeniería en Sistemas Computacionales</p>
+            <ul class="custom-list small text-muted-custom mb-0">
+              <li>Desarrollo de app Android para detección de daltonismo.</li>
+              <li>Implementación de pruebas visuales dentro de la aplicación.</li>
+              <li>Uso de Firebase para almacenamiento y gestión de datos.</li>
+              <li>Presentación en EXPOCIENCIAS Nacional Sonora 2023 y concursos.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="p-4 rounded-4 border bg-white" style="border-color: var(--border-delicate) !important;">
+        <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 mb-3">
+          <h3 class="h5 fw-bold text-navy mb-0"><i class="bi bi-folder-check text-magenta me-2"></i>Proyectos personales y profesionales</h3>
+          <a href="https://alejandralopez.mx/" target="_blank" rel="noopener" class="link-action small">
+            Ver portafolio de proyectos <i class="bi bi-box-arrow-up-right"></i>
+          </a>
+        </div>
+        <div class="row g-3 small">
+          <div class="col-md-6 col-lg-4">
+            <div class="p-3 rounded-3 bg-light h-100">
+              <div class="fw-bold text-navy mb-1">Monitor de producción ECOPAC</div>
+              <p class="text-muted-custom mb-0">Sistema en Python que muestra en tiempo real el estado y rendimiento de producción.</p>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <div class="p-3 rounded-3 bg-light h-100">
+              <div class="fw-bold text-navy mb-1">ColibriView</div>
+              <p class="text-muted-custom mb-0">Aplicación móvil para la detección del daltonismo con pruebas visuales e IA.</p>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <div class="p-3 rounded-3 bg-light h-100">
+              <div class="fw-bold text-navy mb-1">Compilador con gramática LR</div>
+              <p class="text-muted-custom mb-0">App tipo compilador: analiza, valida y traduce un lenguaje simple hacia código en C.</p>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <div class="p-3 rounded-3 bg-light h-100">
+              <div class="fw-bold text-navy mb-1">CatCode</div>
+              <p class="text-muted-custom mb-0">Entorno de desarrollo para escribir, analizar y ejecutar código en un lenguaje propio, con visualización paso a paso.</p>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <div class="p-3 rounded-3 bg-light h-100">
+              <div class="fw-bold text-navy mb-1">Sistema de Biblioteca COBAEM</div>
+              <p class="text-muted-custom mb-0">Aplicación de escritorio en VB .NET para gestionar libros y usuarios.</p>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <div class="p-3 rounded-3 bg-light h-100">
+              <div class="fw-bold text-navy mb-1">Huaraches Artesanales</div>
+              <p class="text-muted-custom mb-0">Página web de catálogo de huaraches artesanales.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HABILIDADES TÉCNICAS Y COMPLEMENTARIAS -->
+  <section id="habilidades" class="section-padding bg-white-soft border-top border-bottom border-2 border-dark">
+    <div class="container">
+      <div class="mb-4">
+        <span class="section-kicker"><i class="bi bi-stars"></i> Capacidades</span>
+        <h2 class="editorial-title h1 mb-0">Habilidades técnicas y complementarias</h2>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-md-6 col-xl-3">
+          <div class="skill-panel h-100">
+            <h3 class="h6 fw-bold text-navy"><i class="bi bi-code-slash text-coral me-2"></i>Lenguajes de Programación</h3>
+            <p class="small text-muted-custom mb-0">Java, C#, JavaScript, HTML, CSS, Python, Kotlin y Django.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-xl-3">
+          <div class="skill-panel h-100">
+            <h3 class="h6 fw-bold text-navy"><i class="bi bi-database text-navy me-2"></i>Bases de Datos</h3>
+            <p class="small text-muted-custom mb-0">MySQL, SQL Server, Firebase, Firebird y MongoDB.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-xl-3">
+          <div class="skill-panel h-100">
+            <h3 class="h6 fw-bold text-navy"><i class="bi bi-boxes text-magenta me-2"></i>Frameworks y Tecnologías</h3>
+            <p class="small text-muted-custom mb-0">.NET, Android Studio, Git, GitHub, Bootstrap y Arduino.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-xl-3">
+          <div class="skill-panel h-100">
+            <h3 class="h6 fw-bold text-navy"><i class="bi bi-vector-pen text-coral me-2"></i>Diseño y Creatividad</h3>
+            <p class="small text-muted-custom mb-0">Figma, Canva, Adobe Express, Inkscape y Lightroom.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="p-3 rounded-4 border bg-white mt-4 small text-muted-custom" style="border-color: var(--border-delicate) !important;">
+        <strong class="text-navy">Habilidades complementarias:</strong> Sistemas operativos Linux (Ubuntu), Windows, Android y macOS con configuración de entornos; manejo de TIC aplicadas a entornos académicos y técnicos; desarrollo de software web y móvil; dibujo artístico y pintura.
+      </div>
+    </div>
+  </section>
+
+  <!-- ARTE Y CREATIVIDAD -->
+  <section id="arte" class="section-padding">
+    <div class="container">
+      <div class="art-card card-top-magenta overflow-hidden">
+        <div class="row g-0 align-items-center">
+          <div class="col-lg-5">
+            <img src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?auto=format&amp;fit=crop&amp;w=800&amp;q=80"
+                 alt="Pintura, pinceles y creación artística" class="art-card-img h-100">
+          </div>
+          <div class="col-lg-7">
+            <div class="p-4 p-lg-5">
+              <span class="section-kicker"><i class="bi bi-brush"></i> Creación visual</span>
+              <h2 class="editorial-title h2 mb-3">Arte y creatividad</h2>
+              <p class="small text-muted-custom mb-3">
+                Proyectos de dibujo artístico, pintura e interfaces visuales donde el arte y la tecnología se unen.
+              </p>
+              <div class="d-flex flex-wrap align-items-center gap-2 mb-4">
+                <span class="tag-chip"><i class="bi bi-paint-bucket"></i> Pintura</span>
+                <span class="tag-chip"><i class="bi bi-pencil"></i> Dibujo artístico</span>
+                <span class="tag-chip"><i class="bi bi-easel"></i> Diseño visual</span>
+              </div>
+              <a href="https://www.instagram.com/arte_ale.lopez?avpt=ZHFyNmVrZnp3eXdl" target="_blank" rel="noopener" class="btn btn-sm btn-outline-artistic">
+                <i class="bi bi-instagram me-1"></i> Trabajos de pintura y dibujo en Instagram
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       NIVEL 2: PORTAFOLIO ACADÉMICO DEL CURSO
+       Curso: Evaluación interactiva
+       ========================================================= -->
+  <section id="portafolio-academico" class="academic-zone py-5">
+    <div class="container">
+
+      <!-- Cabecera y submenú de Nivel 2 -->
+      <div class="academic-header mb-4">
+        <div>
+          <span class="badge-pill-art mb-2">
+            <i class="bi bi-journal-bookmark-fill me-1"></i> Proyecto final · Evaluación interactiva
+          </span>
+          <h2 class="editorial-title display-5 mb-1">Portafolio académico</h2>
+          <p class="text-muted-custom mb-0">
+            Actividades, examen, evidencias y reflexiones del curso.
+          </p>
+        </div>
+
+        <nav aria-label="Atajos del portafolio académico" class="level2-nav mt-4 pt-3 border-top border-2 border-dark">
+          <div class="d-flex flex-wrap align-items-center gap-2">
+            <span class="small fw-extrabold text-navy me-1"><i class="bi bi-signpost-split-fill text-magenta"></i> Ir a:</span>
+            <a href="#acad-tipos" class="lvl2-pill">Tipos de portafolios digitales</a>
+            <a href="#acad-plantillas" class="lvl2-pill">Plantillas</a>
+            <a href="#acad-organizacion" class="lvl2-pill">Organización del contenido</a>
+            <a href="#acad-visual" class="lvl2-pill">Personalización del contenido y apariencia</a>
+            <a href="#acad-conclusion" class="lvl2-pill">Conclusión y evaluación final</a>
+          </div>
+        </nav>
+      </div>
+
+      <!-- TIPOS DE PORTAFOLIOS DIGITALES -->
+      <div id="acad-tipos" class="acad-block mb-4">
+        <span class="section-kicker"><i class="bi bi-layers"></i> Clasificación</span>
+        <h3 class="editorial-title h2 mb-2">Tipos de portafolios digitales</h3>
+        <p class="text-muted-custom mb-4">
+          Los portafolios digitales permiten recopilar, organizar y presentar trabajos, experiencias y logros mediante recursos tecnológicos según su propósito.
+        </p>
+
+        <div class="row g-4">
+          <div class="col-md-4">
+            <div class="type-box h-100 d-flex flex-column">
+              <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&amp;fit=crop&amp;w=700&amp;q=80"
+                   alt="Aprendizaje y evidencias de portafolio académico" class="evidence-top-img">
+              <div class="p-4 flex-grow-1 d-flex flex-column">
+                <h4 class="h5 fw-bold text-navy"><i class="bi bi-mortarboard me-2 text-navy"></i>Portafolio académico</h4>
+                <p class="small text-muted-custom">
+                  Registra avances educativos y productos escolares: tareas, reflexiones, evaluaciones y trabajos para dar seguimiento al aprendizaje.
+                </p>
+                <div class="example-strip mt-auto">
+                  <strong>En este curso:</strong> Las actividades, el examen y las evidencias de Evaluación Interactiva.
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <div class="type-box h-100 d-flex flex-column">
+              <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&amp;fit=crop&amp;w=700&amp;q=80"
+                   alt="Desarrollo de software y trayectoria profesional" class="evidence-top-img">
+              <div class="p-4 flex-grow-1 d-flex flex-column">
+                <h4 class="h5 fw-bold text-coral"><i class="bi bi-briefcase me-2 text-magenta"></i>Portafolio profesional</h4>
+                <p class="small text-muted-custom">
+                  Presenta habilidades, experiencia laboral, proyectos y logros para procesos profesionales o de colaboración.
+                </p>
+                <div class="example-strip mt-auto">
+                  <strong>Proyectos personales:</strong> Experiencia en ECOPAC, COLIBRIVIEW y desarrollo de software.
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <div class="type-box h-100 d-flex flex-column">
+              <img src="https://images.unsplash.com/photo-1460661419201-fd4cecdf8a8b?auto=format&amp;fit=crop&amp;w=700&amp;q=80"
+                   alt="Pintura, dibujo y creación en portafolio creativo" class="evidence-top-img">
+              <div class="p-4 flex-grow-1 d-flex flex-column">
+                <h4 class="h5 fw-bold text-magenta"><i class="bi bi-palette me-2 text-magenta"></i>Portafolio creativo</h4>
+                <p class="small text-muted-custom">
+                  Muestra proyectos visuales, artísticos o digitales (dibujo, pintura, diseño o fotografía) con contexto y estética propia.
+                </p>
+                <div class="example-strip mt-auto">
+                  <strong>Trabajo creativo:</strong> Dibujo artístico, pintura y diseño con Figma, Canva, Adobe Express, Inkscape y Lightroom.
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- PLANTILLAS -->
+      <div id="acad-plantillas" class="acad-block mb-4">
+        <span class="section-kicker"><i class="bi bi-window-sidebar"></i> Selección y personalización</span>
+        <h3 class="editorial-title h2 mb-3">Plantillas</h3>
+        <p class="mb-2">
+          El portafolio se construyó en un sitio web propio —tomando como inspiración visual la plantilla <a href="https://themewagon.com/themes/jessica/" target="_blank" rel="noopener" class="link-action">Jessica en ThemeWagon <i class="bi bi-box-arrow-up-right"></i></a>— con HTML, CSS y Bootstrap 5, sin dejar una plantilla base sin modificar.
+        </p>
+        <ul class="custom-list small text-muted-custom mb-0">
+          <li>Identidad visual coherente y estructura por secciones.</li>
+          <li>Tipografías legibles, jerarquía clara e íconos descriptivos.</li>
+          <li>Diseño adaptable a distintos dispositivos y fácil de actualizar.</li>
+        </ul>
+      </div>
+
+      <!-- ORGANIZACIÓN DEL CONTENIDO -->
+      <div id="acad-organizacion" class="acad-block mb-4">
+        <span class="section-kicker"><i class="bi bi-diagram-3"></i> Estructura</span>
+        <h3 class="editorial-title h2 mb-2">Organización del contenido</h3>
+        <p class="text-muted-custom mb-4">
+          Secciones organizadas para consultar objetivos, evidencias y reflexiones del curso <strong>Evaluación Interactiva</strong>.
+        </p>
+
+        <!-- Objetivos de aprendizaje -->
+        <div class="mb-5">
+          <h4 class="h4 fw-bold text-navy mb-3"><i class="bi bi-bullseye text-magenta me-2"></i>Objetivos de aprendizaje</h4>
+          <ul class="custom-list mb-0">
+            <li>Comprender los fundamentos del diseño instruccional y su relación con la evaluación interactiva.</li>
+            <li>Identificar estrategias y herramientas para construir evaluaciones interactivas y adaptativas.</li>
+            <li>Aplicar la evaluación por competencias considerando conocimientos, habilidades y actitudes.</li>
+            <li>Explorar recursos multimedia y tecnológicos aplicados a procesos educativos.</li>
+            <li>Integrar lógica, tecnología y creatividad en la organización y presentación de evidencias.</li>
+          </ul>
+        </div>
+
+        <!-- Evidencias de trabajo (2x2) -->
+        <div class="mb-5">
+          <h4 class="h4 fw-bold text-navy mb-2"><i class="bi bi-folder2-open text-navy me-2"></i>Evidencias de trabajo</h4>
+          <p class="small text-muted-custom mb-4">Actividades, examen y proyecto final correspondientes al curso.</p>
+
+          <div class="row g-4">
+            <!-- Actividad 1 -->
+            <div class="col-12 col-md-6">
+              <article class="evidence-row-card p-4 h-100 d-flex flex-column">
+                <h5 class="h5 fw-bold text-navy mb-2"><i class="bi bi-file-earmark-pdf text-magenta me-1"></i> Actividad 1. Diseño de evaluación interactiva</h5>
+                <p class="small text-muted-custom mb-2">
+                  <strong>Descripción:</strong> Presentación sobre fundamentos del diseño instruccional, rúbricas interactivas, evaluaciones adaptativas y evaluación por competencias.
+                </p>
+                <p class="small text-muted-custom mb-3">
+                  <strong>Propósito:</strong> Identificar criterios clave para diseñar evaluaciones que orienten el aprendizaje.
+                </p>
+
+                <div class="ratio ratio-16x9 mb-3 border rounded-3 overflow-hidden bg-white evidence-pdf-frame">
+                  <iframe src="Diseño de evaluación interactiva.pdf" title="Vista previa: Diseño de evaluación interactiva.pdf"></iframe>
+                </div>
+
+                <div class="mt-auto pt-2 border-top small">
+                  <strong>Archivo:</strong> Diseño de evaluación interactiva.pdf
+                  <div class="mt-2">
+                    <a href="Diseño de evaluación interactiva.pdf" target="_blank" rel="noopener" class="link-action">
+                      Abrir PDF <i class="bi bi-box-arrow-up-right"></i>
+                    </a>
+                  </div>
+                </div>
+              </article>
+            </div>
+
+            <!-- Actividad 2 -->
+            <div class="col-12 col-md-6">
+              <article class="evidence-row-card p-4 h-100 d-flex flex-column">
+                <h5 class="h5 fw-bold text-navy mb-2"><i class="bi bi-collection-play text-magenta me-1"></i> Actividad 2. Evaluar con creatividad y tecnología</h5>
+                <p class="small text-muted-custom mb-2">
+                  <strong>Descripción:</strong> Propuesta <em>"Evaluación Multimedia: De las ondas a la solución de problemas reales"</em>, enfocada en competencias mediante recursos multimedia e interactivos (Canva, Genially y CoSpaces), realidad aumentada, evaluación entre pares y autoevaluación.
+                </p>
+                <p class="small text-muted-custom mb-3">
+                  <strong>Propósito:</strong> Valorar de forma formativa el análisis y aplicación de conceptos a situaciones reales.
+                </p>
+
+                <div class="ratio ratio-16x9 mb-3 border rounded-3 overflow-hidden bg-white evidence-pdf-frame">
+                  <iframe src="EVALUACIÓN MULTIMEDIA.pdf" title="Vista previa: EVALUACIÓN MULTIMEDIA.pdf"></iframe>
+                </div>
+
+                <div class="mt-auto pt-2 border-top small">
+                  <strong>Archivo:</strong> EVALUACIÓN MULTIMEDIA.pdf
+                  <div class="mt-2">
+                    <a href="EVALUACIÓN MULTIMEDIA.pdf" target="_blank" rel="noopener" class="link-action">
+                      Abrir PDF <i class="bi bi-box-arrow-up-right"></i>
+                    </a>
+                  </div>
+                </div>
+              </article>
+            </div>
+
+            <!-- Actividad 3 (Examen - en tercera persona, sin darlo por resuelto) -->
+            <div class="col-12 col-md-6">
+              <article class="evidence-row-card p-4 h-100 d-flex flex-column">
+                <h5 class="h5 fw-bold text-navy mb-2"><i class="bi bi-patch-check text-magenta me-1"></i> Actividad 3. Examen del curso</h5>
+                <p class="small text-muted-custom mb-2">
+                  <strong>Descripción:</strong> Instancia de evaluación teórica y conceptual del curso destinada a contrastar la comprensión de los contenidos abordados en clase.
+                </p>
+                <p class="small text-muted-custom mb-3">
+                  <strong>Propósito:</strong> Verificar el dominio conceptual de los temas fundamentales de evaluación interactiva.
+                </p>
+                <div class="mt-auto pt-2 border-top small text-muted-custom">
+                  <strong>Estado:</strong> Evaluación programada dentro del curso.
+                </div>
+              </article>
+            </div>
+
+            <!-- Actividad 4 (Proyecto Final) -->
+            <div class="col-12 col-md-6">
+              <article class="evidence-row-card p-4 h-100 d-flex flex-column">
+                <h5 class="h5 fw-bold text-navy mb-2"><i class="bi bi-globe2 text-navy me-1"></i> Actividad 4. Proyecto final: Portafolio digital</h5>
+                <p class="small text-muted-custom mb-2">
+                  <strong>Descripción:</strong> Portafolio digital personalizado que organiza los elementos requeridos del curso (tipos de portafolios, plantillas, estructura de contenidos, personalización visual y publicación).
+                </p>
+                <p class="small text-muted-custom mb-3">
+                  <strong>Propósito:</strong> Presentar el proceso y productos del curso en un espacio digital estructurado.
+                </p>
+                <div class="mt-auto pt-2 border-top small">
+                  <strong>Ubicación:</strong> Este portafolio digital.
+                  <div class="mt-2"><a href="#portafolio-academico" class="link-action">Ir al inicio del portafolio <i class="bi bi-arrow-up"></i></a></div>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+
+        <!-- Reflexiones personales (2x2; Actividad 3 en tercera persona) -->
+        <div>
+          <h4 class="h4 fw-bold text-navy mb-3"><i class="bi bi-chat-dots text-magenta me-2"></i>Reflexiones personales</h4>
+          <div class="row g-4">
+            <div class="col-12 col-md-6">
+              <div class="reflection-box h-100">
+                <div class="fw-bold text-navy mb-1">Actividad 1: Diseño de evaluación interactiva</div>
+                <p class="small text-muted-custom mb-0">
+                  Comprender los fundamentos del diseño instruccional ayuda a plantear evaluaciones con mayor claridad pedagógica, apoyándose en rúbricas interactivas y criterios adaptativos para dar seguimiento al aprendizaje.
+                </p>
+              </div>
+            </div>
+            <div class="col-12 col-md-6">
+              <div class="reflection-box h-100">
+                <div class="fw-bold text-navy mb-1">Actividad 2: Evaluar con creatividad y tecnología</div>
+                <p class="small text-muted-custom mb-0">
+                  Proponer recursos multimedia, actividades interactivas y revisión entre pares muestra cómo la evaluación puede ir más allá de una prueba tradicional para observar comprensión y resolución de problemas.
+                </p>
+              </div>
+            </div>
+            <div class="col-12 col-md-6">
+              <div class="reflection-box h-100">
+                <div class="fw-bold text-navy mb-1">Actividad 3: Examen del curso</div>
+                <p class="small text-muted-custom mb-0">
+                  El examen del curso constituye una instancia formal para revisar los conceptos estudiados en el temario y contrastar la comprensión teórica con las aplicaciones prácticas vistas en clase.
+                </p>
+              </div>
+            </div>
+            <div class="col-12 col-md-6">
+              <div class="reflection-box h-100">
+                <div class="fw-bold text-navy mb-1">Actividad 4: Proyecto final (Portafolio digital)</div>
+                <p class="small text-muted-custom mb-0">
+                  Integrar las secciones del curso en un sitio web propio permite mantener ordenadas las evidencias y dar continuidad al aprendizaje mediante una estructura clara y personalizable.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- PERSONALIZACIÓN DEL CONTENIDO Y APARIENCIA -->
+      <div id="acad-visual" class="acad-block visual-studio-block mb-4">
+        <div class="visual-bubbles" aria-hidden="true">
+          <span class="v-bubble vb-1"></span>
+          <span class="v-bubble vb-2"></span>
+          <span class="v-bubble vb-3"></span>
+          <span class="v-bubble vb-4"></span>
+          <span class="v-bubble vb-5"></span>
+        </div>
+
+        <div class="position-relative" style="z-index: 2;">
+          <span class="section-kicker"><i class="bi bi-eyedropper"></i> Estética y legibilidad</span>
+          <h3 class="editorial-title h2 mb-2">Personalización del contenido y apariencia</h3>
+          <p class="mb-4">
+            Diseño visual coherente sin rojo, con jerarquía clara, íconos y componentes pensados para facilitar la lectura y navegación.
+          </p>
+
+          <div class="row g-3">
+            <!-- 1. Paleta de colores -->
+            <div class="col-md-6">
+              <div class="creative-pill-card h-100">
+                <div class="creative-icon-ring"><i class="bi bi-palette2"></i></div>
+                <h4 class="h6 fw-bold text-navy mb-2">Paleta de colores</h4>
+                <p class="small text-muted-custom mb-3">
+                  Combinación sin rojo: marfil y blanco suave de base, azul pizarra para textos y botones, rosa malva para acentos, y azul cielo, verde salvia y lila suave para detalles.
+                </p>
+                <div class="d-flex flex-wrap gap-2">
+                  <div class="color-bubble-item">
+                    <span class="color-orb" style="background: #1E3A5F;"></span>
+                    <span class="small fw-semibold text-navy">Azul pizarra</span>
+                  </div>
+                  <div class="color-bubble-item">
+                    <span class="color-orb" style="background: #B85D8B;"></span>
+                    <span class="small fw-semibold text-navy">Rosa malva</span>
+                  </div>
+                  <div class="color-bubble-item">
+                    <span class="color-orb" style="background: #4A77A8;"></span>
+                    <span class="small fw-semibold text-navy">Azul cielo</span>
+                  </div>
+                  <div class="color-bubble-item">
+                    <span class="color-orb" style="background: #5E8C6A;"></span>
+                    <span class="small fw-semibold text-navy">Verde salvia</span>
+                  </div>
+                  <div class="color-bubble-item">
+                    <span class="color-orb" style="background: #F4F0F9; border: 1.5px solid rgba(30,58,95,0.2);"></span>
+                    <span class="small fw-semibold text-navy">Lila suave</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- 2. Tipografías -->
+            <div class="col-md-6">
+              <div class="creative-pill-card h-100">
+                <div class="creative-icon-ring"><i class="bi bi-fonts"></i></div>
+                <h4 class="h6 fw-bold text-navy mb-2">Tipografías</h4>
+                <p class="small text-muted-custom mb-2">
+                  <strong>Playfair Display</strong> en títulos para un carácter editorial y <strong>Plus Jakarta Sans</strong> en textos y navegación para mantener buena legibilidad.
+                </p>
+                <div class="small text-navy fw-semibold mt-auto">
+                  <span style="font-family: 'Playfair Display', serif;">Título con Playfair Display</span> · <span>Texto con Plus Jakarta Sans</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- 3. Elementos visuales -->
+            <div class="col-md-4">
+              <div class="creative-pill-card h-100">
+                <div class="creative-icon-ring"><i class="bi bi-easel"></i></div>
+                <h4 class="h6 fw-bold text-navy mb-2">Elementos visuales</h4>
+                <p class="small text-muted-custom mb-0">
+                  Íconos de Bootstrap Icons, fotografías temáticas, figuras suaves de fondo y vistas previas de los PDF.
+                </p>
+              </div>
+            </div>
+
+            <!-- 4. Jerarquía visual -->
+            <div class="col-md-4">
+              <div class="creative-pill-card h-100">
+                <div class="creative-icon-ring"><i class="bi bi-text-indent-left"></i></div>
+                <h4 class="h6 fw-bold text-navy mb-2">Jerarquía visual</h4>
+                <p class="small text-muted-custom mb-0">
+                  Títulos escalonados, etiquetas de sección, tarjetas definidas y accesos rápidos a cada apartado.
+                </p>
+              </div>
+            </div>
+
+            <!-- 5. Estilo personal -->
+            <div class="col-md-4">
+              <div class="creative-pill-card h-100">
+                <div class="creative-icon-ring"><i class="bi bi-brush"></i></div>
+                <h4 class="h6 fw-bold text-navy mb-2">Estilo personal</h4>
+                <p class="small text-muted-custom mb-0">
+                  Equilibrio entre lógica técnica, dibujo artístico, pintura y diseño visual.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ENLACES Y PUBLICACIÓN (bloque interno antes de la conclusión) -->
+      <div class="p-4 rounded-4 border bg-white mb-4" style="border-color: var(--border-delicate) !important;">
+        <span class="section-kicker"><i class="bi bi-link-45deg"></i> Acceso y difusión</span>
+        <h4 class="h5 fw-bold text-navy mb-2">Enlaces y publicación</h4>
+        <p class="small text-muted-custom mb-2">
+          La navegación cuenta con menús superiores, atajos internos a las secciones y vistas previas o enlaces directos a los archivos PDF de las evidencias del curso.
+        </p>
+        <p class="small mb-2">
+          <strong>Portafolio de proyectos personales:</strong> <a href="https://alejandralopez.mx/" target="_blank" rel="noopener" class="link-action">https://alejandralopez.mx/ <i class="bi bi-box-arrow-up-right"></i></a>
+        </p>
+        <p class="small fw-semibold text-navy mb-0">
+          El enlace externo corresponde a proyectos personales, profesionales y creativos (no a los trabajos de esta materia); los archivos del portafolio académico deben estar accesibles para su revisión.
+        </p>
+      </div>
+
+      <!-- CONCLUSIÓN Y EVALUACIÓN FINAL -->
+      <div id="acad-conclusion" class="conclusion-banner">
+        <h3 class="editorial-title h2 text-white mb-3"><i class="bi bi-flag me-2"></i>Conclusión y evaluación final</h3>
+        <p class="text-white-50 mb-3">
+          Este portafolio reúne los contenidos y evidencias trabajados en Evaluación Interactiva, articulando diseño instruccional, rúbricas interactivas, evaluación adaptativa y evaluación por competencias.
+        </p>
+        <p class="text-white-50 mb-2">
+          Organizar el material en un espacio digital propio permite dar seguimiento al proceso de aprendizaje y mantener una estructura clara, actualizable y accesible.
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CONTACTO -->
+  <section id="contacto" class="section-padding">
+    <div class="container">
+      <div class="contact-box d-flex flex-column flex-md-row align-items-md-center justify-content-between gap-3">
+        <div>
+          <span class="section-kicker mb-1"><i class="bi bi-chat-heart"></i> Contacto</span>
+          <h2 class="editorial-title h2 mb-1">Alejandra López Vega</h2>
+          <p class="small text-muted-custom mb-0">
+            Santiago Tangamandapio, Michoacán, México · <a href="mailto:lv_ale@outlook.com" class="link-action">lv_ale@outlook.com</a>
+          </p>
+        </div>
+        <a href="https://wa.me/523511246346" target="_blank" rel="noopener" class="btn btn-artistic btn-lg">
+          <i class="bi bi-whatsapp me-2"></i>WhatsApp 351 124 6346
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer-artistic py-3">
+    <div class="container d-flex flex-column flex-sm-row justify-content-between align-items-center gap-2">
+      <small class="fw-bold text-navy">© Copyright Portafolio Todos los derechos reservados · Alejandra López Vega</small>
+      <a href="#portafolio-academico" class="small fw-bold text-navy text-decoration-none">Portafolio académico ↑</a>
+    </div>
+  </footer>
+
+  <!-- Bootstrap 5 JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Animación suave al hacer scroll -->
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      const targets = document.querySelectorAll(
+        "section .container > div, .timeline-card, .skill-panel, .art-card, .type-box, .evidence-row-card, .reflection-box, .creative-pill-card, .conclusion-banner, .contact-box"
+      );
+
+      targets.forEach((el, idx) => {
+        el.classList.add("reveal-item");
+        el.style.transitionDelay = `${(idx % 4) * 70}ms`;
+      });
+
+      if ("IntersectionObserver" in window) {
+        const observer = new IntersectionObserver(
+          (entries) => {
+            entries.forEach((entry) => {
+              if (entry.isIntersecting) {
+                entry.target.classList.add("is-visible");
+                observer.unobserve(entry.target);
+              }
+            });
+          },
+          { threshold: 0.08, rootMargin: "0px 0px -30px 0px" }
+        );
+
+        targets.forEach((el) => observer.observe(el));
+      } else {
+        targets.forEach((el) => el.classList.add("is-visible"));
+      }
+    });
+  </script>
+</body>
+</html>
